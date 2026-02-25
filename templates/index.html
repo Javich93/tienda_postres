@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Tienda de Postres</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="hero-image">
+        <h1>Nuestros Postres</h1>
+    </header>
+
+    <div class="catalogo">
+        {% for p in postres %}
+        <div class="card">
+            <img src="{{ url_for('static', filename='images/' + p.id + '.jpg') }}" alt="{{ p.nombre }}">
+            <h3>{{ p.nombre }}</h3>
+            <p>{{ p.descripcion }}</p> {# Ahora mostramos la descripción #}
+            <p class="precio">Precio: ${{ p.precio }}</p>
+            <button class="add-to-cart" data-id="{{ p.id }}" data-nombre="{{ p.nombre }}" data-precio="{{ p.precio }}">Añadir al carrito</button>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="cart-summary">
+        <h2>Tu Pedido</h2>
+        <ul id="cart-items">
+            </ul>
+        <p>Total: $<span id="cart-total">0</span></p>
+        <button id="send-whatsapp">Enviar Pedido por WhatsApp</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>

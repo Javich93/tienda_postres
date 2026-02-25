@@ -1,0 +1,147 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background: #f8f8f8;
+    margin: 0;
+    color: #333;
+}
+
+.hero-image {
+    background-image: url('../images/header_bakery.jpg'); /* Ruta de la imagen */
+    background-size: cover;
+    background-position: center;
+    height: 300px; /* Altura de la imagen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    margin-bottom: 30px;
+}
+
+.hero-image h1 {
+    font-size: 3.5em;
+    margin: 0;
+}
+
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 1.8em;
+    color: #d35400;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 1.1em;
+    color: #666;
+    margin-bottom: 15px;
+    flex-grow: 1; /* Para que las descripciones tengan la misma altura */
+}
+
+.card .precio {
+    font-weight: bold;
+    color: #28a745;
+    font-size: 1.3em;
+    margin-top: auto; /* Empuja el precio hacia abajo */
+}
+
+button {
+    background: #ff7f50;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1.1em;
+    transition: background 0.3s ease;
+    margin-top: 20px;
+}
+
+button:hover {
+    background: #e6673d;
+}
+
+/* Estilos para el resumen del carrito */
+.cart-summary {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 40px auto;
+    max-width: 500px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.cart-summary h2 {
+    color: #d35400;
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 20px;
+}
+
+#cart-items li {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px dashed #eee;
+    font-size: 1.1em;
+}
+
+#cart-items li:last-child {
+    border-bottom: none;
+}
+
+#cart-total {
+    font-weight: bold;
+    color: #28a745;
+    font-size: 1.5em;
+}
+
+#send-whatsapp {
+    background-color: #25D366; /* Color de WhatsApp */
+    margin-top: 25px;
+    padding: 15px 30px;
+    font-size: 1.2em;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(37, 211, 102, 0.4);
+}
+
+#send-whatsapp:hover {
+    background-color: #1DA851;
+}
